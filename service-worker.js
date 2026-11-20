@@ -1,17 +1,11 @@
-const CACHE_NAME = "biology-divisions-v1";
+const CACHE_NAME = "biology-divisions-v2";
 const PRECACHE_URLS = [
   "./index.html",
-  "./index.css",
-  "./index.js",
+  "./style.css",
+  "./script.js",
   "./zoology.html",
-  "./zoology.css",
-  "./zoology.js",
   "./botany.html",
-  "./botany.css",
-  "./botany.js",
   "./microbiology.html",
-  "./microbiology.css",
-  "./microbiology.js"
 ];
 
 self.addEventListener("install", (event) => {

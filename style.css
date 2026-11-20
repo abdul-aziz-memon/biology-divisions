@@ -123,3 +123,184 @@ h1 span { color: #b4e49a; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
 }
+
+/* Shared subject-page styles */
+.subject-hero {
+  position: relative;
+  min-height: 310px;
+  padding: 58px max(11vw, 32px);
+  overflow: hidden;
+  color: #fff;
+  background: linear-gradient(116deg, #224b3b, #51835b);
+}
+.hero-copy { position: relative; z-index: 1; }
+.breadcrumb {
+  display: inline-block;
+  margin-bottom: 26px;
+  color: #d9ebe4;
+  font-size: 11px;
+  font-weight: 600;
+}
+.subject-hero .eyebrow {
+  color: #b9dfa8;
+  font-size: 10px;
+  letter-spacing: 1.55px;
+  text-transform: uppercase;
+}
+.subject-hero h1 {
+  margin: 0 0 9px;
+  font-size: clamp(42px, 5vw, 60px);
+  letter-spacing: -2.7px;
+}
+.subject-hero .lead { margin: 0; color: #d7e7db; font-size: 15px; }
+.hero-illustration {
+  position: absolute;
+  right: 15%;
+  top: 37px;
+  width: 230px;
+  height: 230px;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(255, 255, 255, .25);
+  border-radius: 50%;
+  background: rgba(255, 255, 255, .06);
+}
+.hero-illustration span { font-size: 80px; }
+.hero-illustration i {
+  position: absolute;
+  inset: 23px;
+  border: 1px dashed rgba(255, 255, 255, .25);
+  border-radius: 50%;
+}
+.hero-illustration b {
+  position: absolute;
+  right: -34px;
+  bottom: 15px;
+  padding: 12px 15px;
+  border-radius: 8px;
+  background: #e0efbd;
+  color: #345a42;
+  font-size: 9px;
+  letter-spacing: 1px;
+  line-height: 1.6;
+}
+.content-layout {
+  width: min(1000px, calc(100% - 48px));
+  margin: 0 auto;
+  padding: 69px 0 82px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 260px;
+  gap: 68px;
+  align-items: start;
+}
+.article-section { margin-bottom: 48px; }
+.article-section .eyebrow { color: #538265; }
+.article-section h2 { margin: 0 0 15px; font-size: 26px; letter-spacing: -1px; }
+.article-section > p:not(.eyebrow) { color: var(--muted); font-size: 13px; line-height: 1.9; }
+.topic-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 22px;
+}
+.topic {
+  min-height: 145px;
+  padding: 18px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: #fff;
+}
+.topic span { color: #6b9b77; font-size: 10px; font-weight: 700; }
+.topic h3 { margin: 13px 0 7px; font-size: 14px; }
+.topic p { margin: 0; color: var(--muted); font-size: 11px; line-height: 1.7; }
+.fact-box {
+  margin-top: 22px;
+  padding: 17px 19px;
+  display: flex;
+  gap: 13px;
+  border-radius: 9px;
+  background: #edf5e9;
+  color: #3e7452;
+}
+.fact-box > span { font-size: 17px; }
+.fact-box p { margin: 0; color: #566c5b; font-size: 12px; line-height: 1.8; }
+.side-card {
+  position: sticky;
+  top: 24px;
+  padding: 23px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: #fff;
+}
+.side-icon {
+  width: 43px;
+  height: 43px;
+  margin-bottom: 20px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  background: #edf5e9;
+  font-size: 21px;
+}
+.side-card .eyebrow { color: #538265; }
+.side-card h2 { margin: 0 0 17px; font-size: 18px; letter-spacing: -.5px; }
+.side-card dl { margin: 0; }
+.side-card dl div { padding: 12px 0; border-top: 1px solid #edf1ed; }
+.side-card dt { margin-bottom: 4px; color: #87938c; font-size: 10px; }
+.side-card dd { margin: 0; font-size: 12px; font-weight: 700; }
+.side-link {
+  margin-top: 14px;
+  padding-top: 16px;
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px solid #edf1ed;
+  color: #347651;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.zoology-page .subject-hero { background: linear-gradient(116deg, #24484a, #397c72); }
+.zoology-page .subject-hero .eyebrow { color: #95c4a4; }
+.zoology-page .subject-hero .lead { color: #d7e7e1; }
+.zoology-page .hero-illustration b { background: #d7edbc; }
+
+.microbiology-page .subject-hero { background: linear-gradient(116deg, #313d68, #59669a); }
+.microbiology-page .subject-hero .eyebrow { color: #c3caee; }
+.microbiology-page .subject-hero .lead { color: #e0e2ef; }
+.microbiology-page .hero-illustration b { background: #e3e5fc; color: #424d7b; }
+.microbiology-page .article-section .eyebrow,
+.microbiology-page .side-card .eyebrow { color: #6373a2; }
+.microbiology-page .topic span { color: #737fac; }
+.microbiology-page .fact-box { background: #eff0fa; color: #5d6a9c; }
+.microbiology-page .fact-box p { color: #5c6381; }
+.microbiology-page .side-icon { background: #eff0fa; }
+.microbiology-page .side-link { color: #516394; }
+
+@media (max-width: 700px) {
+  .site-header {
+    height: auto;
+    min-height: 72px;
+    padding: 15px 20px;
+    align-items: flex-start;
+    gap: 14px;
+    flex-direction: column;
+  }
+  nav { width: 100%; gap: 0; justify-content: space-between; }
+  nav a { font-size: 11px; }
+  .subject-hero { padding: 45px 25px; }
+  .hero-illustration { right: -82px; opacity: .38; transform: scale(.8); }
+  .content-layout {
+    width: calc(100% - 36px);
+    padding: 45px 0;
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+  .side-card { position: static; }
+  .site-footer { padding: 20px; gap: 12px; flex-wrap: wrap; }
+  .site-footer p { order: 3; width: 100%; }
+  .topic-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 430px) {
+  .topic-grid { grid-template-columns: 1fr; }
+  .topic { min-height: 0; }
+}
